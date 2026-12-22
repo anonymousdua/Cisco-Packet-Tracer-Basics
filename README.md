@@ -69,7 +69,7 @@ Then switch back to `main` and add the lesson to the index below.
 
 | #  | Branch     | Topic | Status      |
 |----|------------|-------|-------------|
-| 1  | `lesson-1` | TBD   | Not started |
+| 1  | [`lesson-1`](https://github.com/anonymousdua/Cisco-Packet-Tracer-Basics/tree/lesson-1) | Connecting two PCs directly with a cross-over cable | Done |
 
 ---
 
