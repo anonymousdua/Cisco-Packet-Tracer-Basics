@@ -70,6 +70,7 @@ Then switch back to `main` and add the lesson to the index below.
 | #  | Branch     | Topic | Status      |
 |----|------------|-------|-------------|
 | 1  | [`lesson-1`](https://github.com/anonymousdua/Cisco-Packet-Tracer-Basics/tree/lesson-1) | Connecting two PCs directly with a cross-over cable | Done |
+| 2  | [`lesson-2`](https://github.com/anonymousdua/Cisco-Packet-Tracer-Basics/tree/lesson-2) | Basic hub network with six PCs in a star layout | In progress |
 
 ---
 
